@@ -1,2 +1,10 @@
-Welcome to the BugJournal wiki!
-This is a test sentence
+--> DissallowConcurrentExecution
+--> use new Guid for job ids
+--> preserve null or empty
+--> async await continue with
+
+-----Check these>>>>
+--> async/await 
+--> record c#
+--> func delegate
+--> Aggregate Root
